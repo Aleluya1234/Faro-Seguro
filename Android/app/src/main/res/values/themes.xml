@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FaroSeguro" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#FF071B2E</item>
+    </style>
+</resources>

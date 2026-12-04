@@ -1,0 +1,6 @@
+usuarios.json
+secretos.json
+key.pem
+cert.pem
+registro.log
+__pycache__/

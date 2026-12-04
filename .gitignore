@@ -1,0 +1,12 @@
+# Secretos: NUNCA se suben a GitHub
+arduino_secrets.h
+secretos.json
+usuarios.json
+key.pem
+cert.pem
+registro.log
+__pycache__/
+pruebas/banco
+respaldo_antes_del_tema/
+.venv/
+.vscode/
